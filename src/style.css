@@ -1,0 +1,75 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f7f9fa; color:#162c38; font:15px 'Manrope Variable',sans-serif; --green:#006f60 }
+button,input,select { font:inherit; color:inherit; border:none; background:none; padding:0 }
+button,select { cursor:pointer; font-weight:700 }
+button,.row,.location,.rating,footer,nav,.filters,.bar,label,.search,i,.tile { display:flex; align-items:center; gap:8px }
+button:hover { color:var(--green) }
+header { background:white; border-bottom:1px solid #e4e9eb }
+nav,main { width:min(1136px,92%); margin:auto }
+nav,.bar,.meta { justify-content:space-between }
+nav { height:72px }
+.brand { font-size:23px; letter-spacing:-1px; gap:0; font-weight:850 }
+.brand span,footer button,.empty button { color:var(--green) }
+i,.tile { justify-content:center; border-radius:12px }
+i { background:var(--green); color:white; width:38px; height:38px; margin-right:9px }
+.saved,.filters button,label { border:1px solid #dae2e4; background:white; padding:10px 16px; border-radius:24px; font-size:14px }
+.saved[aria-pressed=true],.filters [aria-pressed=true] { color:white; background:var(--green); border-color:var(--green) }
+.hero { margin:28px 0 22px; border-radius:22px; padding:32px 40px; background:#def4ee url(/town.svg) right bottom / auto 100% no-repeat }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(30px,4vw,44px); letter-spacing:-1.8px; color:#103e39; line-height:1.2 }
+p { margin:8px 0 22px; font-size:16px; color:#476360 }
+.search { width:min(460px,55%); background:white; border-radius:12px; color:#60737c; padding:0 17px; gap:12px; box-shadow:0 3px 12px #1545380c }
+.search:focus-within { outline:2px solid var(--green) }
+input { width:100%; min-width:0; height:52px; outline:none; color:#182d38 }
+.filters { flex-wrap:wrap; gap:10px }
+.filters button:hover,.saved:hover { border-color:var(--green) }
+.bar { margin:30px 0 16px }
+h2 { font-size:23px; letter-spacing:-.6px }
+small { display:inline-block; font-size:14px; color:#34665e; background:#e1efec; padding:3px 9px; border-radius:20px; vertical-align:3px }
+label { border-radius:10px; padding:8px 12px }
+select { font-size:13px }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; padding-bottom:50px }
+article,dialog,.empty { background:white; border:1px solid #e0e7e9; border-radius:18px; padding:22px; box-shadow:0 3px 7px #1b344005 }
+.row { gap:14px }
+.tile { width:56px; height:56px; border-radius:16px; flex:none }
+.Plumbing { background:#e7f2ff; color:#2167af }
+.Electrical { background:#fff2cf; color:#905605 }
+.Cleaning { background:#e9e5ff; color:#6745b1 }
+.Carpentry { background:#ffe9da; color:#99461f }
+.Painting { background:#fce4ef; color:#ac3769 }
+h3 { font-size:18px; letter-spacing:-.5px }
+.location,.rating,footer { gap:5px; font-size:13px; color:#596c78 }
+.location { margin-top:5px }
+.mark { margin-left:auto; align-self:flex-start; padding:3px; color:#71838e }
+.mark[aria-pressed=true] { color:var(--green) }
+.meta { margin:20px 0; gap:4px }
+.tag { font-size:12px; font-weight:750; border-radius:7px; padding:5px 10px }
+strong { color:#162c38; font-size:15px }
+footer { border-top:1px solid #e7edef; padding-top:16px }
+footer strong { font-size:18px }
+footer button { margin-left:auto; font-size:14px; gap:4px }
+footer button:hover,.empty button { text-decoration:underline }
+.empty { text-align:center }
+.empty button { display:inline }
+dialog { width:min(400px,90%); color:inherit; padding:30px }
+dialog h2 { margin-top:24px }
+dialog .mark { float:right }
+dialog::backdrop { background:#102e3b77 }
+@media(max-width:1100px) {
+  .grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .hero { background-size:48% auto }
+}
+@media(max-width:740px) {
+  .grid { grid-template-columns:1fr; gap:14px }
+  .hero { padding:24px 18px 115px; background-size:auto 120px; margin:16px 0 }
+  .search { width:100%; font-size:14px; padding:0 12px }
+  p { font-size:14px; margin-bottom:16px }
+  .filters { gap:6px }
+  .filters button,.saved,label { padding:8px 10px; font-size:12px; gap:5px }
+  h2,.brand { font-size:19px }
+  .bar { margin:22px 0 14px; flex-wrap:wrap; gap:8px }
+  article { padding:18px }
+  .rating,select { font-size:12px }
+  nav { height:62px }
+  h3 { font-size:16px }
+}

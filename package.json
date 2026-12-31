@@ -1,0 +1,22 @@
+{
+  "name": "service-providers",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.2"
+  },
+  "scripts": {
+    "build": "esbuild src/app.jsx --bundle --external:/town.svg --minify --loader:.woff2=dataurl --outdir=dist",
+    "start": "npm run build && node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "lucide-react": "^1.97.0",
+    "@fontsource-variable/manrope": "^6.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
