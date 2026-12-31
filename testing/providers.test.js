@@ -1,9 +1,9 @@
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { server } from './server.js';
-import { createDatabase } from './src/providers.js';
-import { filterProviders } from './src/filter.js';
+import { server } from '../backend/server.js';
+import { createDatabase } from '../database/providers.js';
+import { filterProviders } from '../frontend/filter.js';
 
 let url;
 before(async () => {
@@ -35,7 +35,7 @@ test('search ignores padding and case and respects category', async () => {
 
 test('city-counts.sql counts every provider in the sample data', () => {
   const db = createDatabase();
-  const sql = readFileSync(new URL('./city-counts.sql', import.meta.url), 'utf8');
+  const sql = readFileSync(new URL('../database/city-counts.sql', import.meta.url), 'utf8');
   const results = db.prepare(sql).all();
   assert.deepEqual(results.map(r => [r.city, r.provider_count]), [
     ['Hyderabad', 3], ['Bengaluru', 2], ['Mumbai', 2], ['Pune', 2], ['Chennai', 1]

@@ -6,8 +6,8 @@
     "node": ">=24.2"
   },
   "scripts": {
-    "build": "esbuild src/app.jsx --bundle --external:/town.svg --minify --loader:.woff2=dataurl --outdir=dist",
-    "start": "npm run build && node server.js",
+    "build": "esbuild frontend/app.jsx --bundle --external:/town.svg --minify --loader:.woff2=dataurl --outdir=dist",
+    "start": "npm run build && node backend/server.js",
     "test": "node --test"
   },
   "dependencies": {

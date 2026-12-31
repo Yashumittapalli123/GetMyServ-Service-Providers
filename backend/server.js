@@ -1,14 +1,14 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
-import { createDatabase } from './src/providers.js';
+import { createDatabase } from '../database/providers.js';
 
 const db = createDatabase();
 const providers = db.prepare('SELECT * FROM providers ORDER BY id');
 const assets = new Map([
-  ['/', ['src/index.html', 'text/html']],
-  ['/app.js', ['dist/app.js', 'text/javascript']],
-  ['/app.css', ['dist/app.css', 'text/css']],
-  ['/town.svg', ['src/town.svg', 'image/svg+xml']]
+  ['/', ['../frontend/index.html', 'text/html']],
+  ['/app.js', ['../dist/app.js', 'text/javascript']],
+  ['/app.css', ['../dist/app.css', 'text/css']],
+  ['/town.svg', ['../frontend/town.svg', 'image/svg+xml']]
 ]);
 
 export const server = createServer(async (req, res) => {
