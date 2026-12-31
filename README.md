@@ -51,4 +51,4 @@ Import `testing/Providers.postman_collection.json` into Postman while the server
 
 ## AI disclosure
 
-OpenAI Codex generated the initial implementation, fictional sample data, illustration, SQL, tests and documentation. It also ran automated browser and API checks, fixed the search issue and prepared a captioned demo.
+I ran the app locally, tested the API in Postman and captured the results. I used OpenAI Codex to generate the initial code and SQL, help with debugging and Postman setup, and prepare tests, documentation and a demo.
